@@ -16,8 +16,9 @@ You don't want to have to backport upgrades to old versions of the software beca
 
 ## Solution
 
-Use the Web.
+Use the Web. If you must write desktop software, target Linux.
 
 ## Examples
 
-All websites.
+- Linux
+- All websites
