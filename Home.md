@@ -19,6 +19,7 @@ The suggested order of reading is from "largest scale" to "smallest scale" patte
 
 Here are the largest-scale patterns we've written about so far:
 
+- [[BuyWhatYouCanSellWhatYouCant]]
 - [[ShallowOrgChart]]
 - [[MatrixManagement]]
 - [[FullTimeAllocation]]
