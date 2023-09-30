@@ -19,6 +19,7 @@ The suggested order of reading is from "largest scale" to "smallest scale" patte
 
 Here are the largest-scale patterns we've written about so far:
 
+- [[UsersPay]]
 - [[BuyWhatYouCanSellWhatYouCant]]
 - [[ShallowOrgChart]]
 - [[MatrixManagement]]
@@ -29,9 +30,12 @@ Here are the largest-scale patterns we've written about so far:
 - [[RelativeEstimates]]
 - [[PairProgramming]]
 - [[PairingStation]]
+- [[WorkstationSetup]]
 - [[DailyPairRotation]]
 - [[WorkingToRule]]
 - [[WalkingSkeleton]]
+- [[AutomaticDevSetup]]
+- [[ReproducibleBuild]]
 - [[ReadmeDrivenDevelopment]]
 - [[Prototype]]
 - [[Spike]]
@@ -39,6 +43,7 @@ Here are the largest-scale patterns we've written about so far:
 - [[TestDrivenDevelopment]]
 - [[SmokeTest]]
 - [[ContinuousIntegration]]
+- [[FunctionalCoreImperativeShell]]
 - [[TestDataRepository]]
 - [[CharacterizationTest]]
 
