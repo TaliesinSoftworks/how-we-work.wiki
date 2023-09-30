@@ -19,9 +19,25 @@ The suggested order of reading is from "largest scale" to "smallest scale" patte
 
 Here are the largest-scale patterns we've written about so far:
 
+- [[ShallowOrgChart]]
+- [[MatrixManagement]]
+- [[FullTimeAllocation]]
+- [[BalancedTeam]]
 - [[PrioritizedBacklog]]
 - [[EstimationMeeting]]
 - [[RelativeEstimates]]
+- [[PairProgramming]]
+- [[PairingStation]]
+- [[DailyPairRotation]]
+- [[WorkingToRule]]
+- [[WalkingSkeleton]]
+- [[ReadmeDrivenDevelopment]]
+- [[Prototype]]
+- [[Spike]]
+- [[400MillisecondFeedbackLoop]]
+- [[TestDrivenDevelopment]]
+- [[SmokeTest]]
+- [[ContinuousIntegration]]
 - [[TestDataRepository]]
 - [[CharacterizationTest]]
 
@@ -32,7 +48,8 @@ Patterns are concrete. They are arrangements of particular things in physical an
 Here are the principles we've used in developing this pattern language:
 
 - [[RelativeAssessment]]
-- [[StackRankedPriority]]
+- [[ShallowHierarchy]]
 - [[FeedbackUpIntentDown]]
 - [[MutualBenefit]]
-- [[LeastSurprise]]
+- [[SmallSteps]]
+- [[WholeSystemImprovement]]
