@@ -1,12 +1,38 @@
 # How We Work - Wiki
 
-This wiki houses a [[PatternLanguage]] for making software.
+This wiki houses a [[PatternLanguage]] for making software, and a set of [[Principle]]s for deriving new patterns.
 
 A [[Pattern]] is a way of arranging things—[[Center]]s—to reduce [[Resistance]] in an information-processing system.
-Each [[Pattern]] in the language solves a particular type of resistance that arises in a particular context.
+Each [[Pattern]] in the language solves a particular type of resistance that arises from the conflicting [[Force]]s in a particular context.
 
 The patterns form a language in two senses:
 
 - First, patterns can be composed to solve complex, novel problems, just as words can be composed to form an infinite variety of sentences.
 - Second, patterns are a means of communication among practitioners. Patterns raise the level of abstraction at which we can talk about
   how to solve problems.
+
+## Organization of the Language
+
+The pattern language is structured as a network. Each pattern relates to many others.
+
+The suggested order of reading is from "largest scale" to "smallest scale" patterns. For example, you might start by reading about industry-level and company-level patterns, then progress to team-level and architectural patterns, and finish with the smallest-scale patterns that deal with minute details in code.
+
+Here are the largest-scale patterns we've written about so far:
+
+- [[PrioritizedBacklog]]
+- [[EstimationMeeting]]
+- [[RelativeEstimates]]
+- [[TestDataRepository]]
+- [[CharacterizationTest]]
+
+## Principles
+
+Patterns are concrete. They are arrangements of particular things in physical and virtual space. [[Principle]]s are more abstract. Each principle describes a way in which several good patterns are similar. Principles can give you ideas for creating new patterns.
+
+Here are the principles we've used in developing this pattern language:
+
+- [[RelativeAssessment]]
+- [[StackRankedPriority]]
+- [[FeedbackUpIntentDown]]
+- [[MutualBenefit]]
+- [[LeastSurprise]]
