@@ -1,0 +1,1 @@
+People should not split their time between teams/products.
