@@ -4,7 +4,7 @@ The concept of a center may seem a bit hard to grasp. However, I am sure that yo
 
 To see that you already understand what a center is, imagine a whirlpool in a stream.
 
-![a whirlpool](whirlpool.png)
+![a whirlpool](https://benchristel.github.io/process-to-processes/intro/whirlpool.png)
 
 What is a whirlpool? It's not a set of water molecules. The physical material that makes up the whirlpool is rapidly and constantly changing. It's also not an exact shape; the particular ripples in the water are constantly changing. It's not separable from the stream itself; you can't lift it out of the water and take it home with you.
 
