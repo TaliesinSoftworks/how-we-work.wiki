@@ -21,6 +21,7 @@ Here are the largest-scale patterns we've written about so far:
 
 - [[StablePlatform]]
 - [[UsersPay]]
+- [[CompetitiveMarket]]
 - [[Freemium]]
 - [[BuyWhatYouCanSellWhatYouCant]]
 - [[ShallowOrgChart]]
