@@ -79,3 +79,13 @@ but a direction in which to improve.
 - [[MeetingExpectations]]
 - [[Kindness]]
 - [[Sustainability]]
+
+## Properties
+
+Values identify the big problems we're addressing. Patterns solve known subproblems. Principles hint at approaches to novel problems.
+
+Properties are different. Properties describe _how things will look when we've successfully applied principle-following patterns in pursuit of our values_.
+
+These properties are heuristics, not hard-and-fast rules. But taken together, they can give us a sense of the health of the environment we're operating in. When all the properties are present, we feel good. When they're not, we know something has to change.
+
+- [[Roughness]]
