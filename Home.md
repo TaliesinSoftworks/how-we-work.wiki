@@ -60,6 +60,8 @@ Here are the largest-scale patterns we've written about so far:
 
 Patterns are concrete. They are arrangements of particular things in physical and virtual space. [[Principle]]s are more abstract. Each principle describes a way in which several good patterns are similar. Principles can give you ideas for creating new patterns.
 
+Principles also inform how we think about our values. For example, the principle of [[RelativeAssessment]] gives us a way to measure [[Kindness]] and [[MeetingExpectations]]. The principles of [[MutualBenefit]] and [[WholeSystemImprovement]] remind us not to forget one value in pursuit of another.
+
 Here are the principles we've used in developing this pattern language:
 
 - [[RelativeAssessment]]
