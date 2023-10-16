@@ -40,6 +40,7 @@ Here are the largest-scale patterns we've written about so far:
 - [[WorkstationSetup]]
 - [[DailyPairRotation]]
 - [[WorkingToRule]]
+- [[DevEnvironment]]
 - [[WalkingSkeleton]]
 - [[AutomaticDevSetup]]
 - [[ReproducibleBuild]]
@@ -53,6 +54,7 @@ Here are the largest-scale patterns we've written about so far:
 - [[FunctionalCoreImperativeShell]]
 - [[TestDataRepository]]
 - [[CharacterizationTest]]
+- [[FlatTestSuite]]
 
 ## Principles
 
@@ -66,3 +68,12 @@ Here are the principles we've used in developing this pattern language:
 - [[MutualBenefit]]
 - [[SmallSteps]]
 - [[WholeSystemImprovement]]
+
+## Values
+
+Values express what we're trying, ultimately, to do. They're not quite "goals", because they don't specify a desired end state,
+but a direction in which to improve.
+
+- [[MeetingExpectations]]
+- [[Kindness]]
+- [[Sustainability]]
