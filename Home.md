@@ -91,7 +91,8 @@ Properties are different. Properties describe _how things will feel when we've s
 These properties are heuristics, not hard-and-fast rules. But taken together, they can give us a sense of the health of the environment we're operating in. When all the properties are present, we feel good. When they're not, we know something has to change.
 
 - [[Metacognition]]
-- [[WisdomOverRules]]
+- [[JudgementOverRules]]
+- [[Allostasis]]
 - [[Trust]]
 - [[SharedKnowledge]]
 - [[Collaboration]]
@@ -111,3 +112,16 @@ These properties are heuristics, not hard-and-fast rules. But taken together, th
 - [[SelfSimilarity]]
 - [[Roughness]]
 - [[NotSeparateness]]
+
+## Theories
+
+Theories (a.k.a. "mental models" or "views") are a way of making sense of the world around us,
+and predicting how it will react to our input.
+A theory of a codebase helps us predict the effects of changes we might make to the code.
+
+- [[36Views]] - the metatheory
+- [[SoftwareDevelopmentSystem]]
+- [[Resistance]]
+- [[SoftwareDevelopmentIsLearning]]
+- [[Behavior]]
+- [[Ennead]]
