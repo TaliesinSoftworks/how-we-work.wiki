@@ -115,13 +115,19 @@ These properties are heuristics, not hard-and-fast rules. But taken together, th
 
 ## Theories
 
-Theories (a.k.a. "mental models" or "views") are a way of making sense of the world around us,
-and predicting how it will react to our input.
+Theories (a.k.a. "mental models" or "views") are a way of making sense of the world,
+and predicting the course of future events.
 A theory of a codebase helps us predict the effects of changes we might make to the code.
+
+Theories aren't objective truth. They're provisional, incomplete, and sometimes contradictory. That's okay.
+All they need to do is make useful predictions.
 
 - [[36Views]] - the metatheory
 - [[SoftwareDevelopmentSystem]]
+- [[Force]]
 - [[Resistance]]
 - [[SoftwareDevelopmentIsLearning]]
+- [[GoodhartsLaw]]
+- [[DohertyThreshold]]
 - [[Behavior]]
 - [[Ennead]]
